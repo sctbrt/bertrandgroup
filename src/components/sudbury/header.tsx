@@ -1,12 +1,10 @@
-import Link from "next/link"
-
 export function SudburyHeader() {
   return (
     <header className="sb-header">
       <div className="sb-header__inner">
-        <Link href="/sudbury" className="sb-header__logo">
+        <a href="/" className="sb-header__logo">
           <span className="sb-header__name">Bertrand Brands</span>
-        </Link>
+        </a>
         <a href="#get-started" className="sb-header__link">
           Get started &rarr;
         </a>

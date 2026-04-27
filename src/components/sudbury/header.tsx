@@ -2,7 +2,7 @@ export function SudburyHeader() {
   return (
     <header className="sb-header">
       <div className="sb-header__inner">
-        <a href="/" className="sb-header__logo">
+        <a href="https://bertrandbrands.ca/" className="sb-header__logo">
           <span className="sb-header__name">Bertrand Brands</span>
         </a>
         <a href="#get-started" className="sb-header__link">

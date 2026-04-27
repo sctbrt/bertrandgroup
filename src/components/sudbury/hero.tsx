@@ -29,6 +29,7 @@ export function SudburyHero() {
       <style>{`
         .sb-hero {
           min-height: 100vh;
+          min-height: 100svh;
           display: flex;
           align-items: center;
           justify-content: center;
@@ -111,6 +112,7 @@ export function SudburyHero() {
         @media (max-width: 480px) {
           .sb-hero {
             min-height: 90vh;
+            min-height: 90svh;
             padding: var(--space-xl) var(--space-sm);
           }
           .sb-hero__title {

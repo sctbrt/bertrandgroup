@@ -231,6 +231,7 @@ export function Hero() {
       <style>{`
         .bg-hero {
           min-height: 100vh;
+          min-height: 100svh;
           display: flex;
           flex-direction: column;
           align-items: center;
@@ -415,7 +416,7 @@ export function Hero() {
           .bg-hero__canvas { max-width: 480px; }
         }
         @media (max-width: 480px) {
-          .bg-hero { min-height: 85vh; }
+          .bg-hero { min-height: 85vh; min-height: 85svh; }
           .bg-hero__canvas { max-width: 320px; }
         }
       `}</style>

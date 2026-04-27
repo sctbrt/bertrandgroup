@@ -76,9 +76,13 @@ export function StickyCta() {
           background: rgba(10, 10, 10, 0.95);
           border-top: 1px solid var(--border);
           padding: 0.75rem var(--space-sm);
+          padding-bottom: calc(0.75rem + env(safe-area-inset-bottom));
           transform: translateY(100%);
           transition: transform var(--duration-fast) var(--ease-out);
           pointer-events: none;
+        }
+        @media (max-width: 768px) {
+          main { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
         }
         .sb-sticky--visible {
           transform: translateY(0);

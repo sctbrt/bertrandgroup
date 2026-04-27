@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 
 const offerings = [
   { value: "starter", label: "Starter Site — $750 (Recommended)" },
@@ -11,6 +11,14 @@ const offerings = [
 export function GetStartedForm() {
   const [step, setStep] = useState(1)
   const [submitted, setSubmitted] = useState(false)
+
+  useEffect(() => {
+    if (submitted) {
+      document
+        .getElementById("get-started")
+        ?.scrollIntoView({ block: "start", behavior: "smooth" })
+    }
+  }, [submitted])
 
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
